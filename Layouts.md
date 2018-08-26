@@ -1,6 +1,0 @@
-![](https://github.com/libercoinproject/Qwark-Wallet/blob/layouts/Dashboard.png?raw=true)
-![](https://github.com/libercoinproject/Qwark-Wallet/blob/layouts/MyAdresses.png?raw=true)
-![](https://github.com/libercoinproject/Qwark-Wallet/blob/layouts/Receive.png?raw=true)
-![](https://github.com/libercoinproject/Qwark-Wallet/blob/layouts/Send.png?raw=true)
-![](https://github.com/libercoinproject/Qwark-Wallet/blob/layouts/Obfuscation.png?raw=true)
-![](https://github.com/libercoinproject/Qwark-Wallet/blob/layouts/Transactions.png?raw=true)
